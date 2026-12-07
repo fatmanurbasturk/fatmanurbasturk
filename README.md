@@ -1,7 +1,7 @@
 # Hi, I'm Fatma 👋
 
 - 🎓 **Education:** Sophomore in Computer Engineering at Istanbul Medeniyet University.
-- 🚀 **Projects:** Member of the Bufo Robotaksi / TEKNOFEST team.
+- 🚀 **Projects & Focus:** EmbeddedSystem, Industrial Problems.
 - 🛠️ **Technologies & Interests:** C, C++, Data Structures, ROS 2, Embedded Systems, Linux, Git & GitHub.
 - 🎯 **Goal:** Specializing in autonomous vehicle systems, embedded software, and hardware-software integration.
 
